@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0F172A"/>
+  <rect x="44" y="44" width="424" height="424" rx="72" fill="#1E293B" stroke="#334155" stroke-width="6"/>
+  <!-- ECU Chip Pins -->
+  <g fill="#60A5FA">
+    <rect x="156" y="96" width="22" height="36" rx="4"/>
+    <rect x="208" y="96" width="22" height="36" rx="4"/>
+    <rect x="260" y="96" width="22" height="36" rx="4"/>
+    <rect x="312" y="96" width="22" height="36" rx="4"/>
+    <rect x="156" y="380" width="22" height="36" rx="4"/>
+    <rect x="208" y="380" width="22" height="36" rx="4"/>
+    <rect x="260" y="380" width="22" height="36" rx="4"/>
+    <rect x="312" y="380" width="22" height="36" rx="4"/>
+    <rect x="96" y="156" width="36" height="22" rx="4"/>
+    <rect x="96" y="208" width="36" height="22" rx="4"/>
+    <rect x="96" y="260" width="36" height="22" rx="4"/>
+    <rect x="96" y="312" width="36" height="22" rx="4"/>
+    <rect x="380" y="156" width="36" height="22" rx="4"/>
+    <rect x="380" y="208" width="36" height="22" rx="4"/>
+    <rect x="380" y="260" width="36" height="22" rx="4"/>
+    <rect x="380" y="312" width="36" height="22" rx="4"/>
+  </g>
+  <!-- Chip Body -->
+  <rect x="132" y="132" width="248" height="248" rx="32" fill="#0F172A" stroke="#2563EB" stroke-width="10"/>
+  <!-- Brand Mark -->
+  <text x="256" y="272" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, Arial, sans-serif" font-size="84" font-weight="800" letter-spacing="2">BRK</text>
+  <rect x="184" y="300" width="144" height="12" rx="6" fill="#2563EB"/>
+</svg>

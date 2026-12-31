@@ -1,0 +1,6 @@
+{
+  "name": "BRK TUNING — إرسال ملفات وحدات التحكم",
+  "description": "بوابة عربية لرفع ملفات وحدات التحكم الإلكترونية للسيارات (ECU) وطلب التعديلات المناسبة وإرسال الطلب مباشرة عبر تلكرام.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
